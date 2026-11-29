@@ -1,29 +1,57 @@
-SkyFall
+Skyfall
 
-The Sky is pure black. stars twinkle and turn very slow. Every few seconds a star falls acroos the screen with a sparks behind it.
+A slowly spinning night sky with twinkinling stars and neon shooting stars.
 
-Features
+Description
 
-Stars in the balck Sky
-The total sky turns slowly.
-Stars falls every 2 to 5 seconds.
-click anywhere to make a star fall.
+Stars is a small animation that runs in the browser. It fills the screen with a night skay that very slowly. Each star twinkles on its own, and a few rare bigger ones have a stronger glow. Some stars are white, and have a light blue or purple tint.
 
-Images are upload in the form of files.
+Move your mouse and the sky shifts a little in the opposite direction. stars that are closer move move than the far ones, which gives it a feeling of depth.
 
-How to run it
+Every few seconds a shooting stars streaks across the sky toward the bottom left. Each one has a bright white head, a colorful neon tail(cyan,pink,purple or green) and leaves a few tiny sparks behind it. Sometimes two comes close together. Click anywhere to make one yourself.
 
-Clone the git Repo 
+The number of stars depends on your screen size, so big screens get more stars.
+
+It is made with plain HTML, CSS and Javascript.
+
+Screenshots
+
+https://github.com/arunreddyyy/Skyfall/blob/29d4a4e4c83a11d05b93adeb3a4b66398faeedc3/Screenshot%20(185).png
+https://github.com/arunreddyyy/Skyfall/blob/29d4a4e4c83a11d05b93adeb3a4b66398faeedc3/Screenshot%20(186).png
+https://github.com/arunreddyyy/Skyfall/blob/29d4a4e4c83a11d05b93adeb3a4b66398faeedc3/Screenshot%20(187).png
+
+Getting started 
+
+Dependencies
+
+A modern broswer(Chrome, safari..)
+
+
+Installing 
+Download or clone this git repo
 
 https://github.com/arunreddyyy/Skyfall.git
 
-Download it and run in the broswer
+keep index.html, script.js and style.css in the same folder.
 
-             "OR"
+Executing Program
 
-Run through the deployed link.
+Open index.html in your browser
+Move your mouse to shift the sky
+click anywhere to launch a shooting star
 
-https://arunreddyyy.github.io/Skyfall/
+Help
 
+The sky doesn't move with my finger on my phone. The depth effect follows the mouse, so it only works on a computer. Tapping the screen still launches a shooting star on the most phones.
 
-To create an interactive picec of digital art that makes a site look amazing.It uses only HTML , CSS , and JavaScript.
+It runs slowly. Every star has a glow, which can be heavy on older devices or very large screens.In script.js, inside makeStars(), raise the number to 4000 to get fewer stars.
+
+I want more or fewer shooting stars. Look at the loop() function in script.js. The numbers 2000 + Math.random() * 3000 set how many milliseconds pass between them.
+
+I want the sky to spin faster. Change the 0.00015 value in the draw() function 
+
+AI usage
+
+I worte this project myself. I used AI for help with Math.
+
+Estimated AI share of this project code is <5%.
