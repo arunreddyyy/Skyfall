@@ -55,9 +55,9 @@ Change the `0.00015` value in the `draw()` function.
 
 ## AI Usage
 
-I used AI to help with two parts of `script.js`: `makeStars()` (placing the stars in a circle) and the part of `drawFalling()` that draws the shooting star tail.
+I used AI to help with two parts of `script.js`: `makeStars()`  and the part of `drawFalling()` that draws the shooting star tail.
 
-I wrote the rest myself. The estimated AI share of the project code is about 20%.
+I wrote the rest myself. The estimated AI share of the project code is about 12%.
 
 ## License
 
